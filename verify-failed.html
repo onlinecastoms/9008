@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; script-src 'self' file:; base-uri 'none'">
+  <title>电子证书</title>
+  <link rel="stylesheet" href="css/verify-failed.css">
+  <script src="js/verify-failed.js" defer></script>
+</head>
+
+<body>
+  <main class="stage">
+    <section class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dialog-title">
+      <svg class="dialog-icon" viewBox="0 0 66 66" aria-hidden="true">
+        <circle cx="33" cy="33" r="33" fill="#fdf6ec" />
+        <circle cx="33" cy="33" r="14.5" fill="#e6a23c" />
+        <path d="M33 23.5 V39" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" />
+        <circle cx="33" cy="43.4" r="1.9" fill="#fff" />
+      </svg>
+
+      <h1 id="dialog-title">验核失败</h1>
+
+      <p class="dialog-text"><span>可能原因包括：</span><span>① 密码错误；</span><span>② 该证书号对应的证书不存在或</span><span>被撤销。</span><span>请确认证书号和密码后重试。</span></p>
+
+      <button class="dialog-close" id="close-window" type="button">关闭窗口</button>
+    </section>
+  </main>
+</body>
+
+</html>
